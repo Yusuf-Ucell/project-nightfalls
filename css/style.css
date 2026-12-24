@@ -1,0 +1,43 @@
+
+/* =================================
+   PROJECT NIGHTFALL
+   Main Visual Foundation
+================================= */
+
+:root {
+  --color-bg: #09090c;
+  --color-surface: #171419;
+  --color-burgundy: #421b2b;
+  --color-crimson: #a32642;
+  --color-text: #e8e0df;
+  --color-muted: #91878a;
+}
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  min-height: 100vh;
+  background:
+    radial-gradient(
+      circle at center,
+      #29151f 0%,
+      #100d12 45%,
+      var(--color-bg) 100%
+    );
+  color: var(--color-text);
+  font-family: Georgia, serif;
+}
+
+h1 {
+  color: var(--color-text);
+  letter-spacing: 0.18em;
+}
+
+button {
+  font: inherit;
+  cursor: pointer;
+}
